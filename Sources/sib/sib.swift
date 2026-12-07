@@ -2,7 +2,7 @@
 // https://docs.swift.org/swift-book
 
 @main
-struct sibe {
+struct sib {
     static func main() {
         print("Hello, world!")
     }

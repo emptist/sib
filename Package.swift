@@ -4,19 +4,19 @@
 import PackageDescription
 
 let package = Package(
-    name: "sibe",
+    name: "sib",
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .executableTarget(
-            name: "sibe",
+            name: "sib",
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
             ],
         ),
         .testTarget(
-            name: "sibeTests",
-            dependencies: ["sibe"],
+            name: "sibTests",
+            dependencies: ["sib"],
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
             ],
